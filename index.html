@@ -3,14 +3,132 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Calculadora de IMC moderna, rápida e intuitiva. Descubra seu Índice de Massa Corporal, peso ideal, taxa de hidratação e recomendações de saúde.">
-  <title>Calculadora de IMC Pro | Saúde & Bem-Estar</title>
-  
-  <!-- Google Fonts: Plus Jakarta Sans -->
+
+  <!-- =====================================================
+       Primary SEO Meta Tags
+  ====================================================== -->
+  <title>Calculadora de IMC Grátis Online | IMC FitPro — Índice de Massa Corporal</title>
+  <meta name="description" content="Calcule seu IMC (Índice de Massa Corporal) gratuitamente online com a IMC FitPro. Descubra seu peso ideal, faixa saudável, meta de hidratação e recomendações de saúde personalizadas segundo a tabela da OMS.">
+  <meta name="keywords" content="calculadora IMC, IMC online, calcular IMC, índice de massa corporal, peso ideal, IMC saudável, calcular peso ideal, tabela IMC OMS, IMC grátis, saúde e bem-estar">
+  <meta name="author" content="IMC FitPro">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <meta name="theme-color" content="#6366f1">
+  <link rel="canonical" href="https://imcfitpro.app/">
+
+  <!-- =====================================================
+       Open Graph (Facebook, WhatsApp, LinkedIn)
+  ====================================================== -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="IMC FitPro">
+  <meta property="og:url" content="https://imcfitpro.app/">
+  <meta property="og:title" content="Calculadora de IMC Grátis Online | IMC FitPro">
+  <meta property="og:description" content="Calcule seu IMC gratuitamente e descubra seu peso ideal, faixa saudável, meta de hidratação e recomendações de saúde personalizadas segundo a OMS.">
+  <meta property="og:image" content="https://imcfitpro.app/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="IMC FitPro — Calculadora de Índice de Massa Corporal moderna e responsiva">
+  <meta property="og:locale" content="pt_BR">
+
+  <!-- =====================================================
+       Twitter Card
+  ====================================================== -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:site" content="@imcfitpro">
+  <meta name="twitter:creator" content="@imcfitpro">
+  <meta name="twitter:title" content="Calculadora de IMC Grátis Online | IMC FitPro">
+  <meta name="twitter:description" content="Calcule seu IMC gratuitamente e descubra seu peso ideal, faixa saudável e recomendações personalizadas segundo a OMS.">
+  <meta name="twitter:image" content="https://imcfitpro.app/og-image.png">
+  <meta name="twitter:image:alt" content="IMC FitPro — Calculadora de IMC moderna">
+
+  <!-- =====================================================
+       Schema.org Structured Data (JSON-LD)
+  ====================================================== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": "https://imcfitpro.app/#webapp",
+        "name": "IMC FitPro — Calculadora de IMC",
+        "alternateName": "Calculadora de Índice de Massa Corporal",
+        "url": "https://imcfitpro.app/",
+        "description": "Calculadora gratuita de IMC (Índice de Massa Corporal) online. Descubra seu peso ideal, faixa saudável, meta de hidratação e recomendações de saúde segundo a tabela da OMS.",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires JavaScript",
+        "inLanguage": "pt-BR",
+        "isAccessibleForFree": true,
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "BRL"
+        },
+        "featureList": [
+          "Cálculo de IMC segundo tabela da OMS",
+          "Indicador visual de faixa de peso",
+          "Cálculo de peso ideal",
+          "Meta de hidratação diária",
+          "Histórico de medições",
+          "Tema claro e escuro",
+          "Recomendações personalizadas de saúde"
+        ],
+        "screenshot": "https://imcfitpro.app/og-image.png",
+        "publisher": {
+          "@type": "Organization",
+          "name": "IMC FitPro"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://imcfitpro.app/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "O que é IMC?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "IMC significa Índice de Massa Corporal. É um indicador calculado dividindo o peso (em kg) pelo quadrado da altura (em metros): IMC = peso / altura². É o padrão adotado pela Organização Mundial da Saúde (OMS) para classificar o peso corporal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Como calcular o IMC?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O IMC é calculado pela fórmula: IMC = Peso (kg) ÷ [Altura (m) × Altura (m)]. Por exemplo, uma pessoa de 70 kg e 1,75 m tem IMC = 70 ÷ (1,75 × 1,75) = 22,9, classificado como Peso Normal."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Qual é o IMC ideal?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Segundo a OMS, o IMC ideal (Peso Normal) está entre 18,5 e 24,9 kg/m². Abaixo de 18,5 é considerado abaixo do peso; entre 25 e 29,9 é sobrepeso; acima de 30 é obesidade (Graus I, II e III)."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "O IMC é preciso para todos?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "O IMC é um indicador geral e não considera fatores como percentual de gordura, massa muscular, idade e etnia. Para uma avaliação individualizada, recomenda-se a consulta com médico ou nutricionista com bioimpedância."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <!-- =====================================================
+       Performance: Preconnect & Font Loading
+  ====================================================== -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="style.css" as="style">
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  
+
   <!-- CSS Stylesheet -->
   <link rel="stylesheet" href="style.css">
 </head>
@@ -416,6 +534,57 @@
       </div>
     </section>
 
+    <!-- FAQ Section — SEO: visible content aligned with FAQPage schema -->
+    <section class="faq-section" aria-labelledby="faq-heading">
+      <div class="card faq-card">
+        <div class="card-header">
+          <h2 id="faq-heading">Perguntas Frequentes sobre IMC</h2>
+          <p class="subtitle">Tudo o que você precisa saber sobre o Índice de Massa Corporal</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary class="faq-question">
+              <span>O que é IMC?</span>
+              <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <p class="faq-answer">O <strong>IMC (Índice de Massa Corporal)</strong> é um indicador internacional adotado pela Organização Mundial da Saúde (OMS) para classificar o peso corporal em relação à altura. É calculado dividindo o peso (kg) pelo quadrado da altura (m²): <strong>IMC = peso ÷ altura²</strong>.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Como calcular o IMC?</span>
+              <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <p class="faq-answer">A fórmula é simples: <strong>IMC = Peso (kg) ÷ [Altura (m) × Altura (m)]</strong>. Exemplo: uma pessoa de 70 kg e 1,75 m tem IMC = 70 ÷ (1,75 × 1,75) = <strong>22,9</strong>, classificado como <em>Peso Normal</em> pela OMS.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>Qual é o IMC ideal?</span>
+              <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <p class="faq-answer">O IMC considerado saudável está entre <strong>18,5 e 24,9 kg/m²</strong>. Abaixo de 18,5 indica baixo peso; entre 25 e 29,9, sobrepeso; acima de 30, obesidade em graus crescentes (I, II e III) com riscos cardiometabólicos progressivos.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary class="faq-question">
+              <span>O IMC é preciso para todos?</span>
+              <svg class="faq-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </summary>
+            <p class="faq-answer">O IMC é um <strong>indicador geral</strong> e não diferencia massa muscular de gordura corporal. Atletas musculosos podem ter IMC elevado sem excesso de gordura. Para uma avaliação individualizada, recomenda-se consultar um médico ou nutricionista com exame de <em>bioimpedância</em>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
     <!-- Footer -->
     <footer class="app-footer">
       <p>© 2026 <strong>IMC FitPro</strong> — Desenvolvido com foco em saúde, design moderno e precisão científica.</p>
@@ -423,8 +592,8 @@
     </footer>
   </div>
 
-  <!-- JavaScript Script -->
-  <script src="script.js"></script>
+  <!-- JavaScript Script — defer for performance -->
+  <script src="script.js" defer></script>
 </body>
 </html>
 
