@@ -1,8 +1,12 @@
 <!DOCTYPE html>
-<html lang="pt-BR" data-theme="dark">
+<html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Calculadora de IMC moderna, rápida e intuitiva. Descubra seu Índice de Massa Corporal, peso ideal, taxa de hidratação e recomendações de saúde.">
+  <title>Calculadora de IMC Pro | Saúde & Bem-Estar</title>
+  
+  <!-- Google Fonts: Plus Jakarta Sans -->
 
   <!-- =====================================================
        Primary SEO Meta Tags
@@ -128,6 +132,20 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preload" href="style.css" as="style">
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script>
+    (() => {
+      try {
+        const savedTheme = localStorage.getItem('imcp_theme_pref');
+        const theme = savedTheme === 'light' || savedTheme === 'dark'
+          ? savedTheme
+          : (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
 
   <!-- CSS Stylesheet -->
   <link rel="stylesheet" href="style.css">
@@ -596,4 +614,3 @@
   <script src="script.js" defer></script>
 </body>
 </html>
-

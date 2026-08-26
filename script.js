@@ -51,13 +51,20 @@ document.addEventListener('DOMContentLoaded', () => {
   // ------------------------------------------------------------------------
   function initTheme() {
     const savedTheme = localStorage.getItem(STORAGE_KEY_THEME);
-    if (savedTheme) {
+    if (savedTheme === 'light' || savedTheme === 'dark') {
       document.documentElement.setAttribute('data-theme', savedTheme);
     } else {
       const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
       const initialTheme = prefersDark ? 'dark' : 'light';
       document.documentElement.setAttribute('data-theme', initialTheme);
     }
+    updateThemeToggle();
+  }
+
+  function updateThemeToggle() {
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    themeToggleBtn.setAttribute('aria-pressed', String(isDark));
+    themeToggleBtn.setAttribute('aria-label', isDark ? 'Ativar tema claro' : 'Ativar tema escuro');
   }
 
   function toggleTheme() {
@@ -65,6 +72,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
     document.documentElement.setAttribute('data-theme', newTheme);
     localStorage.setItem(STORAGE_KEY_THEME, newTheme);
+    updateThemeToggle();
     showToast(`Modo ${newTheme === 'dark' ? 'escuro' : 'claro'} ativado`);
   }
 
@@ -621,4 +629,3 @@ document.addEventListener('DOMContentLoaded', () => {
     }, 3000);
   }
 });
-
